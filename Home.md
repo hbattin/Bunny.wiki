@@ -11,4 +11,6 @@ unzip gradle-${gradle_version}-all.zip
 
 set the path of gradle bin in /etc/profile or .profile
 
+git clone git@github.com:<account>/<repository-name.git>
+
 
